@@ -130,6 +130,12 @@ window.SOKYRA_I18N.es = {
   "apps.vice_atlas.feat3_desc": "Un quiz, un dato del día y cartas — unos minutos al día ganan Vice Coins y mantienen viva tu racha.",
   "apps.vice_atlas.feat4_title": "Colección y temas",
   "apps.vice_atlas.feat4_desc": "50 cartas únicas de GTA, una línea de tiempo de diez años de la saga, y temas visuales a cambio de monedas.",
+  "apps.vice_atlas.gw_eyebrow": "Sorteo de GTA VI",
+  "apps.vice_atlas.gw_title": "Gana GTA VI para PC",
+  "apps.vice_atlas.gw_desc": "Reúne las 50 cartas de descubrimiento y forja con ellas un boleto. El premio principal es una clave de Steam de GTA VI para PC; el sorteo se hace automáticamente en cuanto se forjen 100 boletos.",
+  "apps.vice_atlas.gw_month": "Cada mes hay tres premios más: Sin anuncios para siempre, el tema exclusivo Platinum y 200 monedas. Para participar bastan 30 cartas y 10 giros con anuncios en el mes.",
+  "apps.vice_atlas.gw_note": "Participar es gratis, +18. Google, Rockstar Games y Take-Two no participan en el sorteo.",
+  "apps.vice_atlas.gw_rules": "Bases del sorteo",
 
   "apps.kapva.meta_title": "Kapva — Sokyra Labs",
   "apps.kapva.meta_description": "Kapva — control financiero con IA, con análisis diarios y un modo Kapva Kids.",

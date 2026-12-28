@@ -130,6 +130,12 @@ window.SOKYRA_I18N.uk = {
   "apps.vice_atlas.feat3_desc": "Квіз, факт дня і картки — кілька хвилин на день приносять Vice Coins і підтримують серію заходів.",
   "apps.vice_atlas.feat4_title": "Колекція і теми",
   "apps.vice_atlas.feat4_desc": "50 унікальних карток GTA, таймлайн десяти років історії серії та теми оформлення за монети.",
+  "apps.vice_atlas.gw_eyebrow": "Розіграш GTA VI",
+  "apps.vice_atlas.gw_title": "Виграй GTA VI для ПК",
+  "apps.vice_atlas.gw_desc": "Зберіть усі 50 карток відкриттів і перекуйте їх у квиток. Головний приз — ключ Steam на GTA VI для ПК; розіграш відбудеться автоматично, щойно буде перековано 100 квитків.",
+  "apps.vice_atlas.gw_month": "Щомісяця — ще три призи: «Без реклами» назавжди, ексклюзивна тема Platinum і 200 монет. Для участі достатньо 30 карток і 10 прокрутів за рекламу за місяць.",
+  "apps.vice_atlas.gw_note": "Участь безкоштовна, 18+. Google, Rockstar Games і Take-Two у розіграші не беруть участі.",
+  "apps.vice_atlas.gw_rules": "Правила розіграшу",
 
   "apps.kapva.meta_title": "Kapva — Sokyra Labs",
   "apps.kapva.meta_description": "Kapva — AI-трекер фінансів із щоденними інсайтами та режимом Kapva Kids.",

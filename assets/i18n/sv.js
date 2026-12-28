@@ -130,6 +130,12 @@ window.SOKYRA_I18N.sv = {
   "apps.vice_atlas.feat3_desc": "En frågesport, ett dagens faktum och kort — några minuter om dagen ger Vice Coins och håller din svit vid liv.",
   "apps.vice_atlas.feat4_title": "Samling och teman",
   "apps.vice_atlas.feat4_desc": "50 unika GTA-kort, en tioårig tidslinje över seriens historia, och visuella teman för mynt.",
+  "apps.vice_atlas.gw_eyebrow": "GTA VI-utlottning",
+  "apps.vice_atlas.gw_title": "Vinn GTA VI till pc",
+  "apps.vice_atlas.gw_desc": "Samla alla 50 upptäcktskort och smid om dem till en lott. Huvudpriset är en Steam-nyckel till GTA VI på pc; dragningen sker automatiskt så snart 100 lotter har smitts.",
+  "apps.vice_atlas.gw_month": "Varje månad finns ytterligare tre priser: Reklamfritt för alltid, det exklusiva Platinum-temat och 200 mynt. 30 kort och 10 reklamsnurr på en månad räcker för att delta.",
+  "apps.vice_atlas.gw_note": "Gratis att delta, 18+. Google, Rockstar Games och Take-Two är inte inblandade i utlottningen.",
+  "apps.vice_atlas.gw_rules": "Regler för utlottningen",
 
   "apps.kapva.meta_title": "Kapva — Sokyra Labs",
   "apps.kapva.meta_description": "Kapva — en AI-ekonomitracker med daglig insikt och ett Kapva Kids-läge.",

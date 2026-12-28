@@ -130,6 +130,12 @@ window.SOKYRA_I18N.zh = {
   "apps.vice_atlas.feat3_desc": "问答、每日趣闻和卡牌——每天几分钟即可赚取 Vice Coins，保持你的连续打卡记录。",
   "apps.vice_atlas.feat4_title": "收藏与主题",
   "apps.vice_atlas.feat4_desc": "50 张独特的 GTA 卡牌、系列十年历史的时间线，以及用代币兑换的视觉主题。",
+  "apps.vice_atlas.gw_eyebrow": "GTA VI 抽奖",
+  "apps.vice_atlas.gw_title": "赢取 PC 版 GTA VI",
+  "apps.vice_atlas.gw_desc": "集齐全部 50 张发现卡，将它们锻造成一张抽奖券。大奖是 PC 版 GTA VI 的 Steam 激活码；锻造满 100 张券后自动开奖。",
+  "apps.vice_atlas.gw_month": "每月另有三个奖品：永久免广告、专属 Platinum 主题和 200 金币。一个月内收集 30 张卡并完成 10 次看广告转盘即可参加。",
+  "apps.vice_atlas.gw_note": "免费参与，18 岁以上。Google、Rockstar Games 和 Take-Two 未参与本次抽奖。",
+  "apps.vice_atlas.gw_rules": "抽奖规则",
 
   "apps.kapva.meta_title": "Kapva — Sokyra Labs",
   "apps.kapva.meta_description": "Kapva —— 带每日洞察和 Kapva Kids 模式的 AI 财务追踪应用。",

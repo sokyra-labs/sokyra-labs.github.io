@@ -130,6 +130,12 @@ window.SOKYRA_I18N.fi = {
   "apps.vice_atlas.feat3_desc": "Tietovisa, päivän fakta ja kortit — muutama minuutti päivässä tuo Vice Coineja ja pitää putkesi elossa.",
   "apps.vice_atlas.feat4_title": "Kokoelma ja teemat",
   "apps.vice_atlas.feat4_desc": "50 ainutlaatuista GTA-korttia, sarjan kymmenen vuoden historian aikajana, ja visuaalisia teemoja kolikoita vastaan.",
+  "apps.vice_atlas.gw_eyebrow": "GTA VI -arvonta",
+  "apps.vice_atlas.gw_title": "Voita GTA VI PC:lle",
+  "apps.vice_atlas.gw_desc": "Kerää kaikki 50 löytökorttia ja takoa niistä arpa. Pääpalkinto on Steam-avain GTA VI:een PC:lle; arvonta tehdään automaattisesti heti, kun 100 arpaa on taottu.",
+  "apps.vice_atlas.gw_month": "Joka kuukausi on lisäksi kolme palkintoa: Ei mainoksia ikuisesti, eksklusiivinen Platinum-teema ja 200 kolikkoa. Osallistumiseen riittää 30 korttia ja 10 mainoskierrosta kuukaudessa.",
+  "apps.vice_atlas.gw_note": "Osallistuminen on ilmaista, 18+. Google, Rockstar Games ja Take-Two eivät ole mukana arvonnassa.",
+  "apps.vice_atlas.gw_rules": "Arvonnan säännöt",
 
   "apps.kapva.meta_title": "Kapva — Sokyra Labs",
   "apps.kapva.meta_description": "Kapva — tekoälyn talousseuranta päivittäisillä oivalluksilla ja Kapva Kids -tilalla.",

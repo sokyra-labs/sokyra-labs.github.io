@@ -130,6 +130,12 @@ window.SOKYRA_I18N.nl = {
   "apps.vice_atlas.feat3_desc": "Een quiz, een weetje van de dag en kaarten — een paar minuten per dag leveren Vice Coins op en houden je reeks in leven.",
   "apps.vice_atlas.feat4_title": "Collectie en thema's",
   "apps.vice_atlas.feat4_desc": "50 unieke GTA-kaarten, een tienjarige tijdlijn van de geschiedenis van de reeks, en visuele thema's voor munten.",
+  "apps.vice_atlas.gw_eyebrow": "GTA VI-winactie",
+  "apps.vice_atlas.gw_title": "Win GTA VI voor pc",
+  "apps.vice_atlas.gw_desc": "Verzamel alle 50 ontdekkingskaarten en smeed ze om tot een lot. De hoofdprijs is een Steam-sleutel voor GTA VI op pc; de trekking gebeurt automatisch zodra er 100 loten zijn gesmeed.",
+  "apps.vice_atlas.gw_month": "Elke maand zijn er nog drie prijzen: Voor altijd reclamevrij, het exclusieve Platinum-thema en 200 munten. 30 kaarten en 10 advertentiespins in een maand zijn genoeg om mee te doen.",
+  "apps.vice_atlas.gw_note": "Gratis meedoen, 18+. Google, Rockstar Games en Take-Two zijn niet bij de winactie betrokken.",
+  "apps.vice_atlas.gw_rules": "Actievoorwaarden",
 
   "apps.kapva.meta_title": "Kapva — Sokyra Labs",
   "apps.kapva.meta_description": "Kapva — een AI-financiëntracker met dagelijkse inzichten en een Kapva Kids-modus.",

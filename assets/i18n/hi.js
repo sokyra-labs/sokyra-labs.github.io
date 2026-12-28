@@ -130,6 +130,12 @@ window.SOKYRA_I18N.hi = {
   "apps.vice_atlas.feat3_desc": "एक क्विज़, दिन की एक जानकारी, और कार्ड्स — दिन के कुछ मिनट Vice Coins कमाते हैं और आपकी स्ट्रीक को जीवित रखते हैं।",
   "apps.vice_atlas.feat4_title": "कलेक्शन और थीम्स",
   "apps.vice_atlas.feat4_desc": "50 यूनीक GTA कार्ड्स, सीरीज़ के दस साल के इतिहास की टाइमलाइन, और कॉइन्स के बदले विज़ुअल थीम्स।",
+  "apps.vice_atlas.gw_eyebrow": "GTA VI गिवअवे",
+  "apps.vice_atlas.gw_title": "PC के लिए GTA VI जीतें",
+  "apps.vice_atlas.gw_desc": "सभी 50 डिस्कवरी कार्ड इकट्ठा करें और उनसे एक टिकट बनाएँ। मुख्य इनाम PC पर GTA VI की Steam key है; 100 टिकट बनते ही ड्रॉ अपने-आप होगा।",
+  "apps.vice_atlas.gw_month": "हर महीने तीन और इनाम: हमेशा के लिए विज्ञापन-मुक्त, एक्सक्लूसिव Platinum थीम और 200 सिक्के। भाग लेने के लिए महीने में 30 कार्ड और विज्ञापन देखकर 10 स्पिन काफ़ी हैं।",
+  "apps.vice_atlas.gw_note": "भाग लेना मुफ़्त है, 18+. Google, Rockstar Games और Take-Two इस गिवअवे से जुड़े नहीं हैं।",
+  "apps.vice_atlas.gw_rules": "गिवअवे के नियम",
 
   "apps.kapva.meta_title": "Kapva — Sokyra Labs",
   "apps.kapva.meta_description": "Kapva — रोज़ाना इनसाइट्स और Kapva Kids मोड वाला AI फाइनेंस ट्रैकर।",

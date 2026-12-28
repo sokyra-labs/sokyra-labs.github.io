@@ -9,6 +9,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Space+Grotesk:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/sokyra.css">
+<style>
+.gw{position:relative;z-index:3;padding:0 var(--pad) 56px}
+.gw-card{position:relative;overflow:hidden;border:1px solid rgba(255,194,61,.35);border-radius:22px;padding:30px 24px;background:radial-gradient(120% 140% at 100% 0%,rgba(255,194,61,.16),rgba(255,61,129,.08) 45%,transparent 70%),rgba(255,255,255,.02)}
+.gw-card .eyebrow{color:#ffc23d}
+.gw-title{margin:12px 0 16px}
+.gw-text{font-size:15px;line-height:1.6;color:var(--fog60);max-width:62ch;margin-bottom:10px}
+.gw-note{font-size:12px;color:var(--fog40);margin-top:16px}
+@media(min-width:960px){.gw-card{padding:44px 48px}}
+</style>
 </head>
 <body class="locked">
 <div id="pre"><div class="pre-in"><img class="pre-mark" src="images/sokyra-mark.png" alt="Sokyra Labs"><div class="pre-word">Sokyra&nbsp;Labs</div><div class="pre-num">000 %</div><div class="pre-bar"><i></i></div></div></div>
@@ -73,6 +82,17 @@
    <div class="shot tilt" data-d="1"><img src="images/vice_atlas/daily.png" alt="" loading="lazy"></div>
    <div class="shot tilt" data-d="2"><img src="images/vice_atlas/news.png" alt="" loading="lazy"></div>
   </div>
+ </div>
+</section>
+
+<section class="gw" data-screen-label="Vice Atlas giveaway">
+ <div class="gw-card rv">
+  <div class="eyebrow" data-i18n="apps.vice_atlas.gw_eyebrow">Розыгрыш GTA VI</div>
+  <h2 class="h-md gw-title" data-i18n="apps.vice_atlas.gw_title">Выиграй GTA VI для ПК</h2>
+  <p class="gw-text" data-i18n="apps.vice_atlas.gw_desc">Соберите все 50 карточек открытий и перекуйте их в билет. Главный приз — ключ Steam на GTA VI для ПК; розыгрыш пройдёт автоматически, как только будет перековано 100 билетов.</p>
+  <p class="gw-text" data-i18n="apps.vice_atlas.gw_month">Каждый месяц — ещё три приза: «Без рекламы» навсегда, эксклюзивная тема Platinum и 200 монет. Для участия хватит 30 карточек и 10 прокрутов за рекламу за месяц.</p>
+  <a class="pill solid mag" href="giveaway-vice-atlas.html"><span data-i18n="apps.vice_atlas.gw_rules">Правила розыгрыша</span> ↗</a>
+  <p class="gw-note" data-i18n="apps.vice_atlas.gw_note">Участие бесплатное, 18+. Google, Rockstar Games и Take-Two в розыгрыше не участвуют.</p>
  </div>
 </section>
 

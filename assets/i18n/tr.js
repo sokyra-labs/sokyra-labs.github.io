@@ -130,6 +130,12 @@ window.SOKYRA_I18N.tr = {
   "apps.vice_atlas.feat3_desc": "Bir quiz, günün bilgisi ve kartlar — günde birkaç dakika Vice Coins kazandırır ve serinizi canlı tutar.",
   "apps.vice_atlas.feat4_title": "Koleksiyon ve temalar",
   "apps.vice_atlas.feat4_desc": "50 benzersiz GTA kartı, serinin on yıllık tarihinin zaman çizelgesi ve jeton karşılığında görsel temalar.",
+  "apps.vice_atlas.gw_eyebrow": "GTA VI çekilişi",
+  "apps.vice_atlas.gw_title": "PC için GTA VI kazan",
+  "apps.vice_atlas.gw_desc": "50 keşif kartının hepsini topla ve onları bir bilete dönüştür. Büyük ödül, PC için GTA VI Steam anahtarı; 100 bilet dönüştürüldüğünde çekiliş otomatik olarak yapılır.",
+  "apps.vice_atlas.gw_month": "Her ay üç ödül daha: Sonsuza dek reklamsız, özel Platinum teması ve 200 jeton. Katılmak için ayda 30 kart ve reklamla 10 çevirme yeterli.",
+  "apps.vice_atlas.gw_note": "Katılım ücretsiz, 18+. Google, Rockstar Games ve Take-Two çekilişle ilgili değildir.",
+  "apps.vice_atlas.gw_rules": "Çekiliş kuralları",
 
   "apps.kapva.meta_title": "Kapva — Sokyra Labs",
   "apps.kapva.meta_description": "Kapva — günlük analizler ve Kapva Kids modu ile yapay zeka destekli finans takibi.",

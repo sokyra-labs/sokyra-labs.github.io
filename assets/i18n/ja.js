@@ -130,6 +130,12 @@ window.SOKYRA_I18N.ja = {
   "apps.vice_atlas.feat3_desc": "クイズ、今日の豆知識、カード — 1日数分でVice Coinsを獲得し、連続記録を維持できます。",
   "apps.vice_atlas.feat4_title": "コレクションとテーマ",
   "apps.vice_atlas.feat4_desc": "50種類のユニークなGTAカード、シリーズ10年の歴史のタイムライン、そしてコインと交換できるビジュアルテーマ。",
+  "apps.vice_atlas.gw_eyebrow": "GTA VI プレゼント企画",
+  "apps.vice_atlas.gw_title": "PC版 GTA VI を当てよう",
+  "apps.vice_atlas.gw_desc": "発見カード50枚をすべて集めて、チケットに鍛え直しましょう。メイン賞品は PC版 GTA VI の Steam キー。チケットが100枚そろうと自動で抽選が行われます。",
+  "apps.vice_atlas.gw_month": "毎月さらに3つの賞品：広告なし（永久）、限定テーマ Platinum、200コイン。月にカード30枚と広告視聴スピン10回で参加できます。",
+  "apps.vice_atlas.gw_note": "参加無料、18歳以上。Google、Rockstar Games、Take-Two は本企画に関与していません。",
+  "apps.vice_atlas.gw_rules": "企画のルール",
 
   "apps.kapva.meta_title": "Kapva — Sokyra Labs",
   "apps.kapva.meta_description": "Kapva — 毎日のインサイトとKapva Kidsモードを備えたAI家計トラッカー。",

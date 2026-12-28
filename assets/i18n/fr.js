@@ -130,6 +130,12 @@ window.SOKYRA_I18N.fr = {
   "apps.vice_atlas.feat3_desc": "Un quiz, un fait du jour et des cartes — quelques minutes par jour rapportent des Vice Coins et gardent votre série vivante.",
   "apps.vice_atlas.feat4_title": "Collection et thèmes",
   "apps.vice_atlas.feat4_desc": "50 cartes GTA uniques, une frise chronologique de dix ans de la saga, et des thèmes visuels contre des pièces.",
+  "apps.vice_atlas.gw_eyebrow": "Tirage GTA VI",
+  "apps.vice_atlas.gw_title": "Gagnez GTA VI sur PC",
+  "apps.vice_atlas.gw_desc": "Réunissez les 50 cartes découverte et forgez-les en un ticket. Le grand prix est une clé Steam de GTA VI sur PC ; le tirage a lieu automatiquement dès que 100 tickets sont forgés.",
+  "apps.vice_atlas.gw_month": "Chaque mois, trois autres prix : Sans pub à vie, le thème exclusif Platinum et 200 pièces. 30 cartes et 10 tours avec pub dans le mois suffisent pour participer.",
+  "apps.vice_atlas.gw_note": "Participation gratuite, 18+. Google, Rockstar Games et Take-Two ne sont pas impliqués dans ce tirage.",
+  "apps.vice_atlas.gw_rules": "Règlement du tirage",
 
   "apps.kapva.meta_title": "Kapva — Sokyra Labs",
   "apps.kapva.meta_description": "Kapva — un suivi financier par IA avec des analyses quotidiennes et un mode Kapva Kids.",

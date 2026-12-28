@@ -130,6 +130,12 @@ window.SOKYRA_I18N.ar = {
   "apps.vice_atlas.feat3_desc": "اختبار، حقيقة اليوم، وبطاقات — دقائق قليلة يوميًا تمنحك Vice Coins وتحافظ على سلسلتك حية.",
   "apps.vice_atlas.feat4_title": "مجموعة وسمات",
   "apps.vice_atlas.feat4_desc": "50 بطاقة GTA فريدة، خط زمني لعشر سنوات من تاريخ السلسلة، وسمات مرئية مقابل العملات.",
+  "apps.vice_atlas.gw_eyebrow": "سحب GTA VI",
+  "apps.vice_atlas.gw_title": "اربح GTA VI للكمبيوتر",
+  "apps.vice_atlas.gw_desc": "اجمع بطاقات الاكتشاف الخمسين كلها وحوّلها إلى تذكرة. الجائزة الكبرى مفتاح Steam للعبة GTA VI على الكمبيوتر، ويُجرى السحب تلقائيًا بمجرد تحويل 100 تذكرة.",
+  "apps.vice_atlas.gw_month": "وكل شهر ثلاث جوائز أخرى: «بدون إعلانات» للأبد، وسمة Platinum الحصرية، و200 عملة. يكفي للمشاركة 30 بطاقة و10 دورات بمشاهدة الإعلانات خلال الشهر.",
+  "apps.vice_atlas.gw_note": "المشاركة مجانية، +18. لا علاقة لـ Google وRockstar Games وTake-Two بهذا السحب.",
+  "apps.vice_atlas.gw_rules": "قواعد السحب",
 
   "apps.kapva.meta_title": "Kapva — Sokyra Labs",
   "apps.kapva.meta_description": "Kapva — متتبع مالي بالذكاء الاصطناعي مع تحليلات يومية ووضع Kapva Kids.",
